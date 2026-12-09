@@ -1,20 +1,20 @@
 {
-  "name": "listcrunch",
-  "package": "listcrunch",
-  "version": "1.0.0",
-  "title": "مكتبة listcrunch — مكتبة listcrunch للغة APL للغة APL",
-  "description": "مكتبة listcrunch للغة APL. كلمات عربية للغة APL تلف حزمة listcrunch.",
-  "entry": "listcrunch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "listcrunch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "listcrunch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-listcrunch"
+ "name": "listcrunch",
+ "package": "listcrunch",
+ "version": "1.0.0",
+ "title": "مكتبة listcrunch للغة APL",
+ "description": "مكتبة listcrunch للغة APL. كلمات عربية للغة APL تلف حزمة listcrunch.",
+ "entry": "listcrunch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "listcrunch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "listcrunch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-listcrunch"
 }

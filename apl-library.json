@@ -3,7 +3,7 @@
  "package": "listcrunch",
  "version": "1.0.0",
  "title": "مكتبة listcrunch للغة APL",
- "description": "مكتبة listcrunch للغة APL. كلمات عربية للغة APL تلف حزمة listcrunch.",
+ "description": "ضغط البيانات المتسلسلة المتكرّرة بصيغة مقروءة بأسماء عربية: التشفير وفكّه.",
  "entry": "listcrunch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
